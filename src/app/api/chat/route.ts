@@ -16,7 +16,6 @@ export async function POST(req: Request) {
 
 Always provide realistic, accurate data for the destination. Include actual hotel names, real places to visit, and practical itineraries. Prices should be in INR (₹). For weather, provide typical weather for the current season.`,
     messages: await convertToModelMessages(messages),
-    maxSteps: 8,
     tools: {
       showWeather: tool({
         description:
